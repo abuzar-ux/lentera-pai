@@ -1,0 +1,404 @@
+[
+{
+  "format": "lentera-pai", "versi": 1,
+  "materi": {
+    "judul": "Mengenal Allah melalui al-Asmaul Husna: al-'Alim, al-Khabir, as-Sami', al-Bashir",
+    "jenjang": "smp", "kelas": "7", "mapel": "aqidah", "buku": "Contoh materi Lentera PAI", "bab": "1",
+    "data": {
+      "meta": { "durasi": "3 x 40 menit" },
+      "pengantar": "Pernahkah kamu merasa diperhatikan padahal tidak ada siapa pun di dekatmu? Seorang muslim meyakini bahwa Allah selalu mengetahui, mendengar, dan melihat hamba-Nya di mana pun ia berada. Keyakinan itu tumbuh ketika kita mengenal nama-nama Allah yang indah, yaitu al-Asmaul Husna.",
+      "tujuan": [
+        "Menjelaskan makna al-Asmaul Husna beserta dalilnya.",
+        "Menguraikan makna al-'Alim, al-Khabir, as-Sami', dan al-Bashir.",
+        "Menunjukkan contoh perilaku yang meneladani keempat nama tersebut.",
+        "Menganalisis hubungan keyakinan kepada nama-nama Allah dengan sikap jujur dan berhati-hati."
+      ],
+      "bagian": [
+        {
+          "judul": "Apa itu al-Asmaul Husna?",
+          "isi": "Secara bahasa, _al-asma'_ berarti nama-nama dan _al-husna_ berarti yang paling baik. Al-Asmaul Husna adalah nama-nama Allah yang paling baik dan sempurna. Setiap nama menunjukkan kesempurnaan Allah, dan tidak ada satu pun makhluk yang menyamai-Nya.\n\nAllah memerintahkan kita berdoa dengan menyebut nama-nama itu. Rasulullah saw. juga menjelaskan keutamaan orang yang menghafal, memahami, dan mengamalkannya.",
+          "dalil": [
+            { "arab": "وَلِلَّهِ الْأَسْمَاءُ الْحُسْنَىٰ فَادْعُوهُ بِهَا", "latin": "Wa lillāhil-asmā'ul-ḥusnā fad'ūhu bihā", "arti": "Dan Allah memiliki al-Asmaul Husna (nama-nama yang terbaik), maka bermohonlah kepada-Nya dengan menyebut nama-nama itu.", "sumber": "QS. Al-A'raf: 180 (potongan ayat)" },
+            { "arab": "إِنَّ لِلَّهِ تِسْعَةً وَتِسْعِينَ اسْمًا، مِائَةً إِلَّا وَاحِدًا، مَنْ أَحْصَاهَا دَخَلَ الْجَنَّةَ", "arti": "Sesungguhnya Allah memiliki sembilan puluh sembilan nama, seratus kurang satu. Siapa yang menghitungnya (menghafal, memahami, dan mengamalkannya), ia masuk surga.", "sumber": "HR. al-Bukhari dan Muslim" }
+          ],
+          "kotak": { "jenis": "ingat", "judul": "Bukan sekadar hafalan", "isi": "Para ulama menjelaskan bahwa kata _ahshaha_ dalam hadits di atas mencakup menghafal, memahami makna, dan mengamalkan tuntutan setiap nama dalam kehidupan." }
+        },
+        {
+          "judul": "Al-'Alim: Allah Maha Mengetahui",
+          "isi": "Al-'Alim berarti Allah mengetahui segala sesuatu secara sempurna: yang tampak dan yang tersembunyi, yang sudah terjadi, yang sedang terjadi, dan yang akan terjadi. Ilmu Allah tidak didahului ketidaktahuan dan tidak pernah hilang karena lupa.\n\nIlmu manusia sangat terbatas. Ilmuwan paling cerdas pun terus belajar, sementara ilmu Allah meliputi isi hati yang belum sempat diucapkan.",
+          "poin": [
+            "Rajin menuntut ilmu dan tidak sombong dengan ilmu yang dimiliki.",
+            "Mengamalkan dan mengajarkan ilmu kepada orang lain.",
+            "Menjaga niat, karena Allah mengetahui isi hati."
+          ],
+          "dalil": [
+            { "arab": "وَأَسِرُّوا قَوْلَكُمْ أَوِ اجْهَرُوا بِهِ ۖ إِنَّهُ عَلِيمٌ بِذَاتِ الصُّدُورِ", "arti": "Dan rahasiakanlah perkataanmu atau nyatakanlah. Sungguh, Dia Maha Mengetahui segala isi hati.", "sumber": "QS. Al-Mulk: 13" }
+          ]
+        },
+        {
+          "judul": "Al-Khabir: Allah Maha Teliti",
+          "isi": "Al-Khabir berarti Allah mengetahui sesuatu sampai ke bagian yang paling dalam dan paling rinci. Tidak ada perbuatan sekecil apa pun yang luput dari pengetahuan-Nya, termasuk maksud yang tersembunyi di balik perbuatan itu.\n\nKarena itu, kemuliaan seseorang di sisi Allah tidak diukur dari penampilan, harta, atau keturunan, tetapi dari takwa yang ada di dalam dirinya. Hanya Allah yang mengetahui kadar takwa itu dengan teliti.",
+          "poin": [
+            "Teliti dan cermat ketika belajar maupun bekerja.",
+            "Tidak mudah berprasangka buruk, karena kita tidak mengetahui isi hati orang lain.",
+            "Jujur walaupun tidak ada orang yang melihat."
+          ],
+          "dalil": [
+            { "arab": "إِنَّ أَكْرَمَكُمْ عِنْدَ اللَّهِ أَتْقَاكُمْ ۚ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ", "arti": "Sesungguhnya yang paling mulia di antara kamu di sisi Allah ialah orang yang paling bertakwa. Sungguh, Allah Maha Mengetahui, Maha Teliti.", "sumber": "QS. Al-Hujurat: 13 (potongan ayat)" }
+          ]
+        },
+        {
+          "judul": "As-Sami' dan al-Bashir: Maha Mendengar, Maha Melihat",
+          "isi": "As-Sami' berarti Allah mendengar semua suara, yang keras maupun yang berbisik, tanpa terhalang jarak. Al-Bashir berarti Allah melihat segala sesuatu, termasuk yang tersembunyi di tempat paling gelap.\n\nPendengaran dan penglihatan Allah tidak serupa dengan pendengaran dan penglihatan makhluk. Kita menetapkan sifat itu sebagaimana Allah menetapkannya untuk diri-Nya, tanpa menyerupakan-Nya dengan apa pun.",
+          "poin": [
+            "Menjaga lisan dan tulisan, termasuk di media sosial.",
+            "Menjaga pandangan dari hal-hal yang dilarang.",
+            "Memakai telinga dan mata untuk hal yang bermanfaat, seperti mendengar nasihat dan membaca."
+          ],
+          "dalil": [
+            { "arab": "لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ", "latin": "Laisa kamiṡlihī syai'un wa huwas-samī'ul-baṣīr", "arti": "Tidak ada sesuatu pun yang serupa dengan Dia, dan Dia Yang Maha Mendengar, Maha Melihat.", "sumber": "QS. Asy-Syura: 11 (potongan ayat)" }
+          ],
+          "kotak": { "jenis": "kisah", "judul": "Pengaduan Khaulah binti Tsa'labah", "isi": "Khaulah binti Tsa'labah datang kepada Rasulullah saw. untuk mengadukan masalah rumah tangganya. Aisyah ra. yang berada di sudut rumah tidak dapat mendengar seluruh pembicaraan itu. Namun Allah mendengarnya dari atas langit, lalu menurunkan awal surah Al-Mujadilah yang ditutup dengan kalimat _innallaha sami'un bashir_." }
+        }
+      ],
+      "kataKunci": [
+        { "istilah": "Al-Asmaul Husna", "arti": "Nama-nama Allah yang paling baik dan sempurna." },
+        { "istilah": "Al-'Alim", "arti": "Allah Maha Mengetahui segala sesuatu." },
+        { "istilah": "Al-Khabir", "arti": "Allah Maha Teliti, mengetahui hal yang paling rinci dan tersembunyi." },
+        { "istilah": "As-Sami'", "arti": "Allah Maha Mendengar." },
+        { "istilah": "Al-Bashir", "arti": "Allah Maha Melihat." },
+        { "istilah": "Muraqabah", "arti": "Sikap merasa selalu diawasi Allah." }
+      ],
+      "rangkuman": [
+        "Al-Asmaul Husna adalah nama-nama Allah yang terbaik; jumlahnya disebut 99 dalam hadits riwayat al-Bukhari dan Muslim.",
+        "Al-'Alim menunjukkan ilmu Allah yang meliputi segala sesuatu, termasuk isi hati.",
+        "Al-Khabir menunjukkan ketelitian Allah sampai ke hal yang paling rinci.",
+        "As-Sami' dan al-Bashir menunjukkan Allah mendengar dan melihat segala sesuatu tanpa serupa dengan makhluk.",
+        "Buah dari mengenal nama-nama ini adalah muraqabah: jujur, menjaga lisan, menjaga pandangan, dan rajin belajar."
+      ],
+      "refleksi": [
+        "Kapan terakhir kali kamu tergoda berbuat curang karena merasa tidak ada yang melihat?",
+        "Apa satu kebiasaan yang ingin kamu ubah setelah mempelajari as-Sami' dan al-Bashir?",
+        "Bagaimana caramu menjaga niat agar belajar bukan hanya untuk nilai?"
+      ],
+      "game": {
+        "pasangkan": { "judul": "Pasangkan nama dan maknanya", "pasangan": [
+          { "kiri": "Al-'Alim", "kanan": "Maha Mengetahui" },
+          { "kiri": "Al-Khabir", "kanan": "Maha Teliti" },
+          { "kiri": "As-Sami'", "kanan": "Maha Mendengar" },
+          { "kiri": "Al-Bashir", "kanan": "Maha Melihat" },
+          { "kiri": "Al-Asmaul Husna", "kanan": "Nama-nama Allah yang terbaik" },
+          { "kiri": "Muraqabah", "kanan": "Merasa selalu diawasi Allah" }
+        ] },
+        "benarSalah": { "judul": "Benar atau salah?", "pernyataan": [
+          { "teks": "Hadits riwayat al-Bukhari dan Muslim menyebut Allah memiliki 99 nama.", "benar": true, "alasan": "Hadits itu menyebut sembilan puluh sembilan nama, seratus kurang satu." },
+          { "teks": "Pendengaran Allah sama seperti pendengaran manusia, hanya lebih tajam.", "benar": false, "alasan": "QS. Asy-Syura: 11 menegaskan tidak ada sesuatu pun yang serupa dengan Allah." },
+          { "teks": "Al-Khabir berarti Allah mengetahui hal yang paling rinci dan tersembunyi.", "benar": true, "alasan": "Itulah makna Maha Teliti." },
+          { "teks": "Berbisik saat menyontek tidak diketahui Allah karena suaranya sangat pelan.", "benar": false, "alasan": "As-Sami' mendengar bisikan, dan al-'Alim mengetahui isi hati." },
+          { "teks": "Menjaga pandangan dari hal yang dilarang termasuk meneladani al-Bashir.", "benar": true, "alasan": "Kita sadar Allah melihat, sehingga kita menjaga apa yang kita lihat." },
+          { "teks": "Cukup menghafal nama-nama Allah tanpa perlu memahami dan mengamalkannya.", "benar": false, "alasan": "Ulama menjelaskan bahwa menghitung nama Allah mencakup hafalan, pemahaman, dan pengamalan." }
+        ] },
+        "urutkan": { "judul": "Susun potongan ayat", "petunjuk": "Susun potongan QS. Al-A'raf: 180 dari awal (paling atas) sampai akhir.", "langkah": ["وَلِلَّهِ", "الْأَسْمَاءُ", "الْحُسْنَىٰ", "فَادْعُوهُ", "بِهَا"] },
+        "susunKata": { "judul": "Susun kata", "kata": [
+          { "jawab": "ALIM", "petunjuk": "Nama Allah yang berarti Maha Mengetahui" },
+          { "jawab": "KHABIR", "petunjuk": "Nama Allah yang berarti Maha Teliti" },
+          { "jawab": "SAMI", "petunjuk": "Nama Allah yang berarti Maha Mendengar" },
+          { "jawab": "BASHIR", "petunjuk": "Nama Allah yang berarti Maha Melihat" },
+          { "jawab": "MURAQABAH", "petunjuk": "Sikap merasa selalu diawasi Allah" }
+        ] }
+      },
+      "latihan": {
+        "pilihanGanda": [
+          { "soal": "Makna al-Asmaul Husna yang paling tepat adalah ...", "opsi": ["nama-nama malaikat yang mulia", "nama-nama Allah yang paling baik", "sifat wajib bagi para rasul", "nama-nama pintu surga"], "kunci": 1, "pembahasan": "_Al-asma'_ berarti nama-nama dan _al-husna_ berarti yang terbaik, sehingga al-Asmaul Husna adalah nama-nama Allah yang paling baik.", "level": "C2" },
+          { "soal": "Perintah berdoa dengan menyebut al-Asmaul Husna terdapat dalam ...", "opsi": ["QS. Al-Ikhlas: 1", "QS. Al-'Alaq: 1", "QS. Al-A'raf: 180", "QS. An-Nas: 1"], "kunci": 2, "pembahasan": "QS. Al-A'raf: 180: _wa lillahil asma'ul husna fad'uhu biha_.", "level": "C1" },
+          { "soal": "Rani tetap mengerjakan ulangan dengan jujur walaupun pengawas keluar kelas. Sikap Rani paling sesuai dengan keyakinan kepada nama Allah ...", "opsi": ["al-Bashir, karena Allah melihat perbuatannya", "ar-Razzaq, karena Allah memberi rezeki", "al-Ghaffar, karena Allah Maha Pengampun", "al-Quddus, karena Allah Mahasuci"], "kunci": 0, "pembahasan": "Rani sadar Allah Maha Melihat (al-Bashir), sehingga ia jujur walaupun tidak diawasi manusia.", "level": "C3" },
+          { "soal": "Perhatikan potongan ayat berikut. Pesan utamanya adalah ...", "arab": "إِنَّهُ عَلِيمٌ بِذَاتِ الصُّدُورِ", "opsi": ["Allah hanya mengetahui perbuatan yang tampak", "manusia boleh menyembunyikan niat buruk", "manusia dapat mengetahui isi hati orang lain", "Allah mengetahui isi hati, maka niat harus dijaga"], "kunci": 3, "pembahasan": "Ayat QS. Al-Mulk: 13 menegaskan Allah Maha Mengetahui isi hati, sehingga kita wajib menjaga niat.", "level": "C4" },
+          { "soal": "Perbedaan makna al-'Alim dan al-Khabir yang paling tepat adalah ...", "opsi": ["al-'Alim untuk masa lalu, al-Khabir untuk masa depan", "al-'Alim menekankan luasnya ilmu Allah, al-Khabir menekankan ketelitian sampai hal yang tersembunyi", "keduanya hanya berlaku di akhirat", "al-Khabir berarti Allah mendengar bisikan"], "kunci": 1, "pembahasan": "Keduanya berkaitan dengan ilmu Allah. Al-'Alim menunjukkan ilmu yang meliputi segala sesuatu, sedangkan al-Khabir menunjukkan pengetahuan yang sangat rinci.", "level": "C2" },
+          { "soal": "Ayat berikut menjadi dasar keyakinan bahwa ...", "arab": "لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ", "opsi": ["Allah tidak mendengar doa yang diucapkan pelan", "hanya manusia yang mendengar dan melihat", "pendengaran dan penglihatan Allah tidak serupa dengan makhluk", "Allah melihat dengan cara yang sama seperti manusia"], "kunci": 2, "pembahasan": "QS. Asy-Syura: 11 menetapkan sifat mendengar dan melihat bagi Allah sekaligus menafikan keserupaan dengan makhluk.", "level": "C4" },
+          { "soal": "Dimas sering menulis komentar kasar di media sosial memakai akun palsu karena merasa tidak ada yang tahu. Penilaian yang paling tepat berdasarkan materi ini adalah ...", "opsi": ["perbuatannya tetap diketahui Allah, maka ia perlu bertobat dan menjaga tulisannya", "tidak berdosa karena memakai akun palsu", "hanya berdosa jika ketahuan guru", "boleh asalkan tidak menyebut nama orang"], "kunci": 0, "pembahasan": "Allah al-'Alim dan al-Bashir mengetahui dan melihat semua perbuatan, termasuk yang dilakukan secara tersembunyi di dunia maya.", "level": "C5" },
+          { "soal": "Contoh perilaku meneladani as-Sami' adalah ...", "opsi": ["menutup telinga ketika azan berkumandang", "membicarakan aib teman", "memutar musik keras saat orang lain belajar", "mendengarkan nasihat orang tua dan guru dengan baik"], "kunci": 3, "pembahasan": "Meneladani as-Sami' berarti memakai pendengaran untuk hal yang baik, seperti mendengar nasihat.", "level": "C3" }
+        ],
+        "uraian": [
+          { "soal": "Jelaskan perbedaan pendengaran Allah (as-Sami') dengan pendengaran manusia! Sertakan dalilnya.", "kunciJawaban": "Pendengaran Allah sempurna, meliputi semua suara termasuk bisikan, tidak terhalang jarak, dan tidak serupa makhluk (QS. Asy-Syura: 11). Pendengaran manusia terbatas jarak dan kekuatan suara, serta bisa berkurang atau hilang." },
+          { "soal": "Tuliskan dua contoh perilaku di sekolah yang menunjukkan sikap muraqabah, lalu kaitkan dengan nama Allah yang telah dipelajari!", "kunciJawaban": "Contoh: jujur saat ulangan karena Allah al-Bashir; menjaga ucapan tentang teman karena Allah as-Sami'; meluruskan niat belajar karena Allah al-'Alim mengetahui isi hati. Nilai penuh jika dua contoh tepat dan kaitannya jelas." }
+        ]
+      }
+    }
+  }
+},
+{
+  "format": "lentera-pai", "versi": 1,
+  "materi": {
+    "judul": "Wudhu: Fardhu, Sunnah, dan Pembatalnya",
+    "jenjang": "smp", "kelas": "7", "mapel": "fiqih", "buku": "Contoh materi Lentera PAI", "bab": "1",
+    "data": {
+      "meta": { "durasi": "3 x 40 menit" },
+      "pengantar": "Sebelum shalat, thawaf, atau menyentuh mushaf, seorang muslim harus suci dari hadas kecil. Cara menyucikannya adalah dengan berwudhu. Selain membersihkan anggota tubuh, wudhu yang dikerjakan dengan benar juga menghapus dosa-dosa kecil.",
+      "tujuan": [
+        "Menjelaskan pengertian dan dalil wudhu.",
+        "Menyebutkan fardhu dan sunnah wudhu menurut mazhab Syafi'i.",
+        "Membandingkan jumlah fardhu wudhu menurut empat mazhab.",
+        "Mempraktikkan tata cara wudhu secara berurutan dan benar.",
+        "Menganalisis hal-hal yang membatalkan wudhu dalam kasus sehari-hari."
+      ],
+      "bagian": [
+        {
+          "judul": "Pengertian dan dalil wudhu",
+          "isi": "Kata wudhu berasal dari _al-wadha'ah_ yang berarti bersih dan indah. Dalam istilah fiqih, wudhu adalah memakai air pada anggota tubuh tertentu dengan cara tertentu yang diawali niat.\n\nWudhu wajib bagi orang yang hendak shalat. Shalat tanpa wudhu tidak diterima, kecuali bagi orang yang mendapat keringanan bertayamum.",
+          "dalil": [
+            { "arab": "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قُمْتُمْ إِلَى الصَّلَاةِ فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ", "arti": "Wahai orang-orang yang beriman, apabila kamu hendak melaksanakan shalat, maka basuhlah wajahmu dan tanganmu sampai ke siku, sapulah kepalamu, dan (basuhlah) kedua kakimu sampai ke kedua mata kaki.", "sumber": "QS. Al-Ma'idah: 6 (potongan ayat)" },
+            { "arab": "لَا يَقْبَلُ اللَّهُ صَلَاةَ أَحَدِكُمْ إِذَا أَحْدَثَ حَتَّى يَتَوَضَّأَ", "arti": "Allah tidak menerima shalat salah seorang di antara kalian apabila ia berhadas sampai ia berwudhu.", "sumber": "HR. al-Bukhari dan Muslim" }
+          ]
+        },
+        {
+          "judul": "Fardhu wudhu",
+          "isi": "Fardhu wudhu adalah bagian yang wajib dikerjakan. Jika salah satunya tertinggal, wudhu tidak sah. Menurut mazhab Syafi'i yang banyak diamalkan di Indonesia, fardhu wudhu ada enam:",
+          "poin": [
+            "**Niat** di dalam hati, bersamaan dengan basuhan pertama pada wajah.",
+            "**Membasuh seluruh wajah**, dari tempat tumbuh rambut kepala sampai bawah dagu, dan dari telinga ke telinga.",
+            "**Membasuh kedua tangan sampai siku**.",
+            "**Mengusap sebagian kepala**, walaupun hanya beberapa helai rambut di area kepala.",
+            "**Membasuh kedua kaki sampai mata kaki**.",
+            "**Tertib**, yaitu mengerjakan semuanya sesuai urutan."
+          ],
+          "dalil": [
+            { "arab": "نَوَيْتُ الْوُضُوءَ لِرَفْعِ الْحَدَثِ الْأَصْغَرِ فَرْضًا لِلَّهِ تَعَالَى", "latin": "Nawaitul-wuḍū'a liraf'il-ḥadaṡil-aṣgari farḍan lillāhi ta'ālā", "arti": "Aku berniat wudhu untuk menghilangkan hadas kecil, fardhu karena Allah Ta'ala.", "sumber": "Lafaz niat wudhu (niat tempatnya di hati; melafalkannya dianjurkan dalam mazhab Syafi'i)" }
+          ],
+          "kotak": { "jenis": "info", "judul": "Perbandingan empat mazhab", "isi": "- **Hanafi**: empat fardhu, yaitu membasuh wajah, kedua tangan sampai siku, mengusap seperempat kepala, dan membasuh kedua kaki. Niat dan tertib dihukumi sunnah.\n- **Maliki**: tujuh fardhu, yaitu niat, wajah, tangan, seluruh kepala, kaki, menggosok (_ad-dalk_), dan berkesinambungan (_al-muwalah_).\n- **Syafi'i**: enam fardhu seperti di atas.\n- **Hanbali**: enam fardhu, yaitu wajah (termasuk berkumur dan memasukkan air ke hidung), tangan, seluruh kepala termasuk telinga, kaki, tertib, dan berkesinambungan. Niat menjadi syarat sah.\n\nPerbedaan ini lahir dari cara para imam memahami ayat dan hadits. Di sekolah kita mengikuti mazhab Syafi'i, sambil menghormati amalan saudara yang mengikuti mazhab lain." }
+        },
+        {
+          "judul": "Sunnah wudhu",
+          "isi": "Sunnah wudhu adalah amalan yang dianjurkan. Wudhu tetap sah bila sunnah ditinggalkan, tetapi pahalanya berkurang. Sunnah wudhu antara lain:",
+          "poin": [
+            "Membaca basmalah di awal wudhu.",
+            "Membasuh kedua telapak tangan sampai pergelangan.",
+            "Berkumur (_madhmadhah_).",
+            "Memasukkan air ke hidung lalu mengeluarkannya (_istinsyaq_ dan _istintsar_).",
+            "Mengusap kedua telinga.",
+            "Mendahulukan anggota kanan.",
+            "Mengulang setiap basuhan tiga kali.",
+            "Menyela-nyela jari tangan dan kaki.",
+            "Membaca doa setelah wudhu."
+          ],
+          "dalil": [
+            { "arab": "أَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ", "arti": "Aku bersaksi bahwa tidak ada tuhan selain Allah Yang Maha Esa, tidak ada sekutu bagi-Nya, dan aku bersaksi bahwa Muhammad adalah hamba dan utusan-Nya.", "sumber": "Doa setelah wudhu, HR. Muslim" }
+          ],
+          "kotak": { "jenis": "ingat", "judul": "Hemat air", "isi": "Rasulullah saw. berwudhu dengan sekitar satu mud air (kurang lebih dua telapak tangan penuh, ditampung beberapa kali). Membiarkan keran terus mengalir termasuk pemborosan." }
+        },
+        {
+          "judul": "Hal-hal yang membatalkan wudhu",
+          "isi": "Menurut mazhab Syafi'i, wudhu batal karena empat hal berikut:",
+          "poin": [
+            "Keluarnya sesuatu dari kemaluan atau dubur, seperti buang air dan kentut.",
+            "Hilang akal karena tidur yang tidak dalam posisi duduk rapat, pingsan, atau mabuk.",
+            "Bersentuhan kulit antara laki-laki dan perempuan dewasa yang bukan mahram tanpa penghalang.",
+            "Menyentuh kemaluan dengan telapak tangan bagian dalam."
+          ],
+          "kotak": { "jenis": "ingat", "judul": "Tidur sambil duduk", "isi": "Tidur dengan posisi duduk dan pantat menempel rapat pada lantai tidak membatalkan wudhu menurut mazhab Syafi'i. Tidur berbaring atau bersandar sampai pantat terangkat membatalkannya." }
+        }
+      ],
+      "kataKunci": [
+        { "istilah": "Wudhu", "arti": "Bersuci dengan air pada anggota tertentu untuk menghilangkan hadas kecil." },
+        { "istilah": "Hadas kecil", "arti": "Keadaan tidak suci yang dihilangkan dengan wudhu atau tayamum." },
+        { "istilah": "Fardhu", "arti": "Bagian wajib; jika ditinggalkan, wudhu tidak sah." },
+        { "istilah": "Sunnah", "arti": "Amalan yang dianjurkan; menambah pahala." },
+        { "istilah": "Tertib", "arti": "Mengerjakan fardhu wudhu sesuai urutannya." },
+        { "istilah": "Madhmadhah", "arti": "Berkumur." },
+        { "istilah": "Istinsyaq", "arti": "Memasukkan air ke hidung." }
+      ],
+      "rangkuman": [
+        "Wudhu wajib bagi orang yang hendak shalat, berdasarkan QS. Al-Ma'idah: 6.",
+        "Fardhu wudhu menurut mazhab Syafi'i ada enam: niat, wajah, tangan sampai siku, sebagian kepala, kaki sampai mata kaki, dan tertib.",
+        "Jumlah fardhu berbeda antarmazhab: Hanafi empat, Maliki tujuh, Syafi'i dan Hanbali enam.",
+        "Sunnah wudhu menyempurnakan pahala, seperti basmalah, berkumur, dan doa setelah wudhu.",
+        "Wudhu batal karena keluarnya sesuatu dari dua jalan, hilang akal, bersentuhan kulit dengan lawan jenis bukan mahram, dan menyentuh kemaluan dengan telapak tangan (mazhab Syafi'i)."
+      ],
+      "refleksi": [
+        "Apakah wudhumu selama ini sudah tertib dan sempurna? Bagian mana yang sering terlewat?",
+        "Bagaimana caramu berwudhu tanpa memboroskan air?",
+        "Sikap apa yang perlu kamu jaga ketika melihat teman berwudhu dengan cara mazhab lain?"
+      ],
+      "game": {
+        "pasangkan": { "judul": "Pasangkan istilah wudhu", "pasangan": [
+          { "kiri": "Madhmadhah", "kanan": "Berkumur" },
+          { "kiri": "Istinsyaq", "kanan": "Memasukkan air ke hidung" },
+          { "kiri": "Tertib", "kanan": "Berurutan sesuai urutan fardhu" },
+          { "kiri": "Niat", "kanan": "Menyengaja di dalam hati" },
+          { "kiri": "الْمَرَافِق (al-marafiq)", "kanan": "Siku" },
+          { "kiri": "الْكَعْبَيْن (al-ka'bain)", "kanan": "Dua mata kaki" }
+        ] },
+        "benarSalah": { "judul": "Benar atau salah?", "pernyataan": [
+          { "teks": "Wudhu tanpa niat tetap sah menurut mazhab Syafi'i.", "benar": false, "alasan": "Niat adalah fardhu pertama dalam mazhab Syafi'i." },
+          { "teks": "Mengusap sebagian kepala sudah mencukupi menurut mazhab Syafi'i.", "benar": true, "alasan": "Mazhab Syafi'i mencukupkan usapan pada sebagian kepala." },
+          { "teks": "Kentut membatalkan wudhu.", "benar": true, "alasan": "Kentut termasuk sesuatu yang keluar dari dubur." },
+          { "teks": "Berkumur termasuk fardhu wudhu menurut mazhab Syafi'i.", "benar": false, "alasan": "Berkumur hukumnya sunnah dalam mazhab Syafi'i. Mazhab Hanbali memasukkannya ke dalam membasuh wajah." },
+          { "teks": "Membasuh tangan cukup sampai pergelangan saja.", "benar": false, "alasan": "QS. Al-Ma'idah: 6 memerintahkan membasuh tangan sampai siku." },
+          { "teks": "Tertib berarti mengerjakan fardhu wudhu sesuai urutannya.", "benar": true, "alasan": "Tertib adalah fardhu keenam dalam mazhab Syafi'i." }
+        ] },
+        "urutkan": { "judul": "Urutan wudhu", "petunjuk": "Susun tata cara wudhu dari awal sampai akhir.", "langkah": [
+          "Membaca basmalah dan membasuh kedua telapak tangan",
+          "Berkumur dan memasukkan air ke hidung",
+          "Membasuh wajah sambil berniat",
+          "Membasuh kedua tangan sampai siku",
+          "Mengusap sebagian kepala",
+          "Mengusap kedua telinga",
+          "Membasuh kedua kaki sampai mata kaki",
+          "Membaca doa setelah wudhu"
+        ] },
+        "susunKata": { "judul": "Susun kata", "kata": [
+          { "jawab": "WUDHU", "petunjuk": "Bersuci dari hadas kecil sebelum shalat" },
+          { "jawab": "NIAT", "petunjuk": "Fardhu wudhu yang pertama" },
+          { "jawab": "TERTIB", "petunjuk": "Mengerjakan sesuai urutan" },
+          { "jawab": "SIKU", "petunjuk": "Batas membasuh tangan" },
+          { "jawab": "HADAS", "petunjuk": "Keadaan tidak suci yang dihilangkan dengan wudhu atau mandi" }
+        ] }
+      },
+      "latihan": {
+        "pilihanGanda": [
+          { "soal": "Hukum berwudhu bagi orang yang hendak shalat adalah ...", "opsi": ["sunnah", "wajib", "makruh", "mubah"], "kunci": 1, "pembahasan": "Shalat tidak diterima tanpa wudhu (HR. al-Bukhari dan Muslim), sehingga wudhu wajib bagi orang yang hendak shalat.", "level": "C1" },
+          { "soal": "Berdasarkan potongan QS. Al-Ma'idah: 6 berikut, anggota wudhu yang diusap (bukan dibasuh) adalah ...", "arab": "وَامْسَحُوا بِرُءُوسِكُمْ", "opsi": ["wajah", "tangan", "kaki", "kepala"], "kunci": 3, "pembahasan": "_Wamsahu biru'usikum_ berarti usaplah kepalamu.", "level": "C2" },
+          { "soal": "Ahmad berwudhu dengan urutan: membasuh wajah, mengusap kepala, membasuh tangan, lalu membasuh kaki. Menurut mazhab Syafi'i, wudhu Ahmad ...", "opsi": ["sah karena semua anggota terkena air", "tidak sah karena tidak tertib", "sah jika diulang tiga kali", "tidak sah karena tidak berkumur"], "kunci": 1, "pembahasan": "Tertib termasuk fardhu dalam mazhab Syafi'i. Ahmad mendahulukan kepala sebelum tangan, sehingga wudhunya tidak sah.", "level": "C3" },
+          { "soal": "Fatimah tertidur di masjid dalam posisi duduk dengan pantat menempel rapat di lantai, lalu terbangun dan ingin shalat. Menurut mazhab Syafi'i, Fatimah ...", "opsi": ["wajib berwudhu lagi karena semua tidur membatalkan wudhu", "wajib mandi", "tidak perlu berwudhu lagi karena tidurnya dalam posisi duduk rapat", "cukup bertayamum"], "kunci": 2, "pembahasan": "Tidur dalam posisi duduk rapat tidak membatalkan wudhu menurut mazhab Syafi'i.", "level": "C4" },
+          { "soal": "Yang termasuk sunnah wudhu adalah ...", "opsi": ["berkumur", "membasuh wajah", "niat", "tertib"], "kunci": 0, "pembahasan": "Berkumur (madhmadhah) adalah sunnah, sedangkan pilihan lain termasuk fardhu.", "level": "C2" },
+          { "soal": "Perbedaan pendapat mazhab Hanafi dan Syafi'i tentang niat wudhu adalah ...", "opsi": ["keduanya menganggap niat tidak perlu", "Syafi'i menganggap niat sunnah", "Hanafi mewajibkan niat dengan lisan", "Hanafi menganggap niat sunnah, Syafi'i menganggapnya fardhu"], "kunci": 3, "pembahasan": "Mazhab Hanafi menghitung niat sebagai sunnah wudhu, sedangkan mazhab Syafi'i menjadikannya fardhu pertama.", "level": "C4" },
+          { "soal": "Batas membasuh kaki dalam wudhu adalah sampai ...", "opsi": ["lutut", "kedua mata kaki", "betis", "ujung jari kaki saja"], "kunci": 1, "pembahasan": "QS. Al-Ma'idah: 6: _wa arjulakum ilal ka'bain_, kedua kaki sampai kedua mata kaki.", "level": "C1" },
+          { "soal": "Rizal berwudhu di wastafel sekolah yang airnya terbatas, sementara antrean panjang. Sikap yang paling tepat adalah ...", "opsi": ["mengerjakan fardhu dan sunnah secukupnya tanpa boros air", "mengulang setiap basuhan lima kali agar lebih bersih", "membiarkan keran terus mengalir sambil menunggu", "tidak berwudhu dan langsung shalat"], "kunci": 0, "pembahasan": "Rasulullah saw. berwudhu dengan air yang sedikit. Menghemat air sekaligus memberi kesempatan teman yang antre.", "level": "C5" }
+        ],
+        "uraian": [
+          { "soal": "Sebutkan enam fardhu wudhu menurut mazhab Syafi'i beserta batas anggota yang dibasuh!", "kunciJawaban": "Niat; membasuh wajah (dari tempat tumbuh rambut sampai dagu, telinga ke telinga); membasuh tangan sampai siku; mengusap sebagian kepala; membasuh kaki sampai mata kaki; tertib." },
+          { "soal": "Seorang siswa ragu apakah wudhunya batal setelah bersalaman dengan teman lawan jenis yang bukan mahram tanpa penghalang. Jelaskan hukumnya menurut mazhab Syafi'i, lalu sebutkan pendapat mazhab lain yang kamu ketahui!", "kunciJawaban": "Mazhab Syafi'i: batal karena bersentuhan kulit lawan jenis bukan mahram tanpa penghalang. Mazhab Hanafi: tidak batal. Mazhab Maliki dan Hanbali (pendapat masyhur): batal jika disertai syahwat." }
+        ]
+      }
+    }
+  }
+},
+{
+  "format": "lentera-pai", "versi": 1,
+  "materi": {
+    "judul": "Turunnya Wahyu Pertama di Gua Hira",
+    "jenjang": "smp", "kelas": "7", "mapel": "siroh", "buku": "Contoh materi Lentera PAI", "bab": "1",
+    "data": {
+      "meta": { "durasi": "2 x 40 menit" },
+      "pengantar": "Menjelang usia empat puluh tahun, Muhammad saw. semakin sering menyendiri. Beliau gelisah melihat kaumnya menyembah berhala, berjudi, dan menindas orang lemah. Di sebuah gua kecil di Jabal Nur, terjadilah peristiwa yang mengubah sejarah manusia.",
+      "tujuan": [
+        "Menjelaskan latar belakang Nabi Muhammad saw. bertahannuts di Gua Hira.",
+        "Menceritakan kembali peristiwa turunnya wahyu pertama secara runtut.",
+        "Menganalisis sikap Khadijah ra. dan Waraqah bin Naufal dalam menyambut kerasulan Nabi saw.",
+        "Meneladani semangat membaca dan menuntut ilmu dari wahyu pertama."
+      ],
+      "bagian": [
+        {
+          "judul": "Menyendiri di Gua Hira",
+          "isi": "Sebelum diangkat menjadi rasul, Muhammad saw. dikenal sebagai al-Amin, orang yang sangat dipercaya. Namun hatinya tidak tenang melihat keadaan Makkah. Beliau lalu sering pergi ke Gua Hira di Jabal Nur, di pinggiran kota Makkah, untuk bertahannuts.\n\nBeliau membawa bekal dan tinggal di gua itu beberapa malam. Setelah bekalnya habis, beliau pulang kepada Khadijah ra. untuk mengambil bekal lagi, lalu kembali ke gua.",
+          "kotak": { "jenis": "info", "judul": "Apa itu tahannuts?", "isi": "Tahannuts adalah beribadah dan merenung di tempat sunyi untuk menjauhkan diri dari perbuatan dosa." }
+        },
+        {
+          "judul": "Jibril datang membawa wahyu",
+          "isi": "Pada bulan Ramadhan, ketika Muhammad saw. berusia 40 tahun (sekitar tahun 610 M), malaikat Jibril datang ke gua itu dan berkata, \"Bacalah!\" Beliau menjawab:\n\nمَا أَنَا بِقَارِئٍ\n\n\"Aku tidak bisa membaca.\" Jibril lalu memeluk beliau dengan erat sampai beliau merasa sangat payah, kemudian melepaskannya dan kembali berkata, \"Bacalah!\" Hal itu terulang tiga kali. Setelah itu Jibril membacakan lima ayat pertama surah Al-'Alaq.",
+          "dalil": [
+            { "arab": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ۝ خَلَقَ الْإِنْسَانَ مِنْ عَلَقٍ ۝ اقْرَأْ وَرَبُّكَ الْأَكْرَمُ ۝ الَّذِي عَلَّمَ بِالْقَلَمِ ۝ عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ", "arti": "Bacalah dengan (menyebut) nama Tuhanmu yang menciptakan. Dia telah menciptakan manusia dari segumpal darah. Bacalah, dan Tuhanmulah Yang Mahamulia, yang mengajar (manusia) dengan pena. Dia mengajarkan manusia apa yang tidak diketahuinya.", "sumber": "QS. Al-'Alaq: 1-5" }
+          ],
+          "kotak": { "jenis": "ingat", "judul": "Kapan tepatnya?", "isi": "Ulama berbeda pendapat tentang tanggal turunnya wahyu pertama. Pendapat yang masyhur di Indonesia adalah 17 Ramadhan, yang diperingati sebagai Nuzulul Qur'an. Syaikh Shafiyurrahman al-Mubarakfuri dalam _ar-Rahiq al-Makhtum_ menguatkan tanggal 21 Ramadhan." }
+        },
+        {
+          "judul": "Khadijah, istri yang menenangkan",
+          "isi": "Rasulullah saw. pulang dengan hati bergetar dan berkata, \"Selimutilah aku, selimutilah aku!\" Khadijah ra. menyelimuti beliau sampai rasa takutnya hilang. Setelah beliau menceritakan semuanya, Khadijah menenangkan beliau dengan menyebut akhlak mulia beliau: menyambung silaturahim, menanggung beban orang yang lemah, menolong orang miskin, memuliakan tamu, dan membela kebenaran.",
+          "dalil": [
+            { "arab": "كَلَّا وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا", "arti": "Tidak, demi Allah, Allah tidak akan pernah menghinakanmu.", "sumber": "Perkataan Khadijah ra., HR. al-Bukhari" }
+          ],
+          "poin": ["Khadijah ra. menjadi orang pertama yang beriman kepada kerasulan Nabi saw."]
+        },
+        {
+          "judul": "Penjelasan Waraqah bin Naufal",
+          "isi": "Khadijah ra. lalu membawa Nabi saw. menemui sepupunya, Waraqah bin Naufal, seorang tua yang memeluk agama Nasrani dan membaca kitab-kitab terdahulu. Waraqah menjelaskan bahwa yang datang adalah _an-Namus_, yaitu malaikat yang dahulu diutus kepada Nabi Musa as. Ia juga berkata bahwa kaum beliau kelak akan mengusir beliau.\n\nTidak lama kemudian Waraqah wafat, dan wahyu terhenti untuk beberapa waktu (_fatrah al-wahyi_). Setelah itu turun awal surah Al-Muddatstsir yang memerintahkan Nabi saw. untuk mulai memberi peringatan kepada manusia.",
+          "dalil": [
+            { "arab": "يَا أَيُّهَا الْمُدَّثِّرُ ۝ قُمْ فَأَنْذِرْ", "arti": "Wahai orang yang berkemul (berselimut)! Bangunlah, lalu berilah peringatan!", "sumber": "QS. Al-Muddatstsir: 1-2" }
+          ]
+        },
+        {
+          "judul": "Pelajaran untuk kita",
+          "isi": "Peristiwa di Gua Hira memberi banyak pelajaran bagi pelajar muslim:",
+          "poin": [
+            "Islam dimulai dengan perintah membaca, maka menuntut ilmu adalah bagian dari ibadah.",
+            "Ilmu diawali dengan nama Allah, sehingga niat belajar harus lurus.",
+            "Keluarga yang mendukung, seperti Khadijah ra., sangat penting dalam perjuangan kebaikan.",
+            "Ketika menghadapi hal yang belum dipahami, bertanyalah kepada orang yang berilmu, seperti Waraqah bin Naufal."
+          ]
+        }
+      ],
+      "kataKunci": [
+        { "istilah": "Tahannuts", "arti": "Beribadah dan merenung di tempat sunyi." },
+        { "istilah": "Gua Hira", "arti": "Gua di Jabal Nur tempat turunnya wahyu pertama." },
+        { "istilah": "Jibril", "arti": "Malaikat yang menyampaikan wahyu kepada para nabi." },
+        { "istilah": "Nuzulul Qur'an", "arti": "Peristiwa turunnya Al-Qur'an untuk pertama kali." },
+        { "istilah": "An-Namus", "arti": "Sebutan Waraqah untuk malaikat pembawa wahyu, yaitu Jibril." },
+        { "istilah": "Fatrah al-wahyi", "arti": "Masa terhentinya wahyu untuk sementara waktu." }
+      ],
+      "rangkuman": [
+        "Nabi Muhammad saw. bertahannuts di Gua Hira karena gelisah melihat keadaan kaumnya.",
+        "Wahyu pertama, QS. Al-'Alaq: 1-5, turun pada bulan Ramadhan saat beliau berusia 40 tahun.",
+        "Khadijah ra. menenangkan beliau dan menjadi orang pertama yang beriman.",
+        "Waraqah bin Naufal menjelaskan bahwa yang datang adalah an-Namus yang pernah datang kepada Nabi Musa as.",
+        "Setelah masa terhentinya wahyu, turun QS. Al-Muddatstsir yang memerintahkan beliau berdakwah."
+      ],
+      "refleksi": [
+        "Berapa lama rata-rata kamu membaca buku setiap hari? Apa targetmu setelah mempelajari wahyu pertama?",
+        "Siapa orang di sekitarmu yang selalu menenangkan dan mendukungmu seperti Khadijah ra.?",
+        "Apa yang kamu lakukan ketika menemukan pelajaran yang belum kamu pahami?"
+      ],
+      "game": {
+        "pasangkan": { "judul": "Pasangkan tokoh dan peristiwa", "pasangan": [
+          { "kiri": "Gua Hira", "kanan": "Tempat Nabi saw. bertahannuts" },
+          { "kiri": "Jibril", "kanan": "Malaikat pembawa wahyu" },
+          { "kiri": "Khadijah ra.", "kanan": "Istri yang menenangkan Nabi saw." },
+          { "kiri": "Waraqah bin Naufal", "kanan": "Sepupu Khadijah yang membaca kitab terdahulu" },
+          { "kiri": "QS. Al-'Alaq: 1-5", "kanan": "Wahyu pertama" },
+          { "kiri": "QS. Al-Muddatstsir: 1-2", "kanan": "Perintah mulai memberi peringatan" }
+        ] },
+        "benarSalah": { "judul": "Benar atau salah?", "pernyataan": [
+          { "teks": "Wahyu pertama turun ketika Nabi Muhammad saw. berusia 40 tahun.", "benar": true, "alasan": "Beliau diangkat menjadi rasul pada usia 40 tahun." },
+          { "teks": "Ayat pertama yang turun adalah QS. Al-Fatihah: 1-7.", "benar": false, "alasan": "Wahyu pertama adalah QS. Al-'Alaq: 1-5." },
+          { "teks": "Setelah menerima wahyu, Nabi saw. pulang dengan tenang lalu langsung berdakwah di pasar.", "benar": false, "alasan": "Beliau pulang dengan hati bergetar dan meminta diselimuti." },
+          { "teks": "Waraqah bin Naufal menyebut malaikat yang datang sebagai an-Namus.", "benar": true, "alasan": "Waraqah menjelaskan bahwa itu adalah an-Namus yang pernah datang kepada Nabi Musa as." },
+          { "teks": "Tahannuts adalah kegiatan berdagang ke negeri Syam.", "benar": false, "alasan": "Tahannuts adalah beribadah dan merenung di tempat sunyi." },
+          { "teks": "Perintah pertama dalam wahyu pertama adalah membaca.", "benar": true, "alasan": "Kata pertama yang turun adalah _iqra'_, bacalah." }
+        ] },
+        "urutkan": { "judul": "Urutan peristiwa", "petunjuk": "Susun peristiwa dari yang paling awal sampai paling akhir.", "langkah": [
+          "Nabi saw. bertahannuts di Gua Hira",
+          "Jibril datang dan berkata, \"Bacalah!\"",
+          "Jibril membacakan QS. Al-'Alaq: 1-5",
+          "Nabi saw. pulang dan meminta diselimuti",
+          "Khadijah ra. menenangkan Nabi saw.",
+          "Nabi saw. dan Khadijah ra. menemui Waraqah bin Naufal",
+          "Wahyu terhenti untuk sementara waktu",
+          "Turun QS. Al-Muddatstsir, perintah memberi peringatan"
+        ] },
+        "susunKata": { "judul": "Susun kata", "kata": [
+          { "jawab": "HIRA", "petunjuk": "Nama gua tempat wahyu pertama turun" },
+          { "jawab": "JIBRIL", "petunjuk": "Malaikat pembawa wahyu" },
+          { "jawab": "IQRA", "petunjuk": "Kata pertama wahyu, artinya bacalah" },
+          { "jawab": "KHADIJAH", "petunjuk": "Orang pertama yang beriman kepada Nabi saw." },
+          { "jawab": "WARAQAH", "petunjuk": "Sepupu Khadijah yang membaca kitab terdahulu" },
+          { "jawab": "TAHANNUTS", "petunjuk": "Beribadah dan merenung di tempat sunyi" }
+        ] }
+      },
+      "latihan": {
+        "pilihanGanda": [
+          { "soal": "Nabi Muhammad saw. menerima wahyu pertama pada usia ...", "opsi": ["25 tahun", "35 tahun", "40 tahun", "53 tahun"], "kunci": 2, "pembahasan": "Beliau diangkat menjadi rasul pada usia 40 tahun.", "level": "C1" },
+          { "soal": "Wahyu pertama yang diterima Nabi saw. adalah ...", "opsi": ["QS. Al-'Alaq: 1-5", "QS. Al-Fatihah: 1-7", "QS. Al-Muddatstsir: 1-5", "QS. Al-Ikhlas: 1-4"], "kunci": 0, "pembahasan": "Jibril membacakan QS. Al-'Alaq: 1-5 di Gua Hira.", "level": "C1" },
+          { "soal": "Tujuan Nabi saw. bertahannuts di Gua Hira adalah ...", "opsi": ["bersembunyi dari musuh", "beribadah dan merenung, menjauhi kebiasaan buruk kaumnya", "mencari harta karun", "menunggu kafilah dagang"], "kunci": 1, "pembahasan": "Tahannuts adalah beribadah dan merenung di tempat sunyi. Beliau gelisah melihat penyembahan berhala dan kezaliman di Makkah.", "level": "C2" },
+          { "soal": "Ketika Nabi saw. pulang dalam keadaan takut, Khadijah ra. menenangkan beliau dengan menyebut akhlak mulia beliau. Sikap Khadijah menunjukkan ...", "opsi": ["rasa takut yang sama", "keinginan menjadi pemimpin Quraisy", "ketidakpedulian terhadap suami", "istri yang mendukung dan menguatkan suami dalam kebenaran"], "kunci": 3, "pembahasan": "Khadijah ra. menenangkan, meyakinkan, lalu mencarikan penjelasan dari orang berilmu.", "level": "C4" },
+          { "soal": "Pesan utama ayat berikut bagi seorang pelajar adalah ...", "arab": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ", "opsi": ["membaca hanya untuk mendapat nilai", "membaca dan menuntut ilmu dengan niat karena Allah", "yang wajib dibaca hanya Al-Qur'an", "membaca harus dengan suara keras"], "kunci": 1, "pembahasan": "Perintah membaca disandingkan dengan nama Allah: belajar adalah ibadah dan niatnya harus karena Allah.", "level": "C4" },
+          { "soal": "Waraqah bin Naufal menyebut malaikat yang datang kepada Nabi saw. dengan istilah ...", "opsi": ["al-Amin", "al-Hakim", "an-Namus", "al-Muddatstsir"], "kunci": 2, "pembahasan": "Waraqah berkata bahwa itu adalah an-Namus yang pernah diutus kepada Nabi Musa as.", "level": "C2" },
+          { "soal": "Peristiwa yang terjadi setelah Nabi saw. menceritakan pengalamannya kepada Khadijah ra. adalah ...", "opsi": ["Khadijah membawa beliau menemui Waraqah bin Naufal", "beliau hijrah ke Madinah", "turun perintah shalat lima waktu", "beliau berdakwah terang-terangan di Bukit Shafa"], "kunci": 0, "pembahasan": "Khadijah ra. membawa beliau kepada Waraqah bin Naufal untuk meminta penjelasan.", "level": "C3" },
+          { "soal": "Seorang siswa malas membaca buku pelajaran karena merasa semua jawaban bisa dicari di internet. Nasihat yang paling tepat berdasarkan pelajaran wahyu pertama adalah ...", "opsi": ["benar, membaca buku sudah tidak penting", "cukup membaca menjelang ujian", "wahyu pertama memerintahkan membaca dan belajar dengan sungguh-sungguh; internet boleh menjadi alat, tetapi kebiasaan membaca dan memahami tetap dijaga", "belajar adalah tugas guru, bukan murid"], "kunci": 2, "pembahasan": "Perintah iqra' menuntut kebiasaan membaca dan memahami, bukan sekadar mencari jawaban cepat.", "level": "C5" }
+        ],
+        "uraian": [
+          { "soal": "Ceritakan kembali secara singkat peristiwa turunnya wahyu pertama di Gua Hira!", "kunciJawaban": "Memuat: tahannuts di Gua Hira, usia 40 tahun, bulan Ramadhan, Jibril berkata iqra' tiga kali dan Nabi menjawab ma ana bi qari', turun QS. Al-'Alaq: 1-5, Nabi pulang meminta diselimuti, Khadijah menenangkan, menemui Waraqah." },
+          { "soal": "Mengapa sikap Khadijah ra. penting bagi awal perjalanan dakwah Nabi saw.? Hubungkan dengan peranmu di dalam keluarga!", "kunciJawaban": "Khadijah menenangkan, meyakinkan, beriman pertama kali, dan mencarikan penjelasan, sehingga Nabi mendapat dukungan moral. Siswa memberi contoh mendukung anggota keluarga dalam kebaikan." }
+        ]
+      }
+    }
+  }
+}
+]

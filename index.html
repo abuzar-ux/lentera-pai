@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lentera PAI</title>
+<meta name="description" content="Materi Pendidikan Agama Islam: Aqidah, Fiqih, dan Siroh, lengkap dengan game dan latihan soal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='%23c99a2e' stroke='%238a6a12' stroke-width='1.2'%3E%3Crect x='9' y='9' width='22' height='22'/%3E%3Crect x='9' y='9' width='22' height='22' transform='rotate(45 20 20)'/%3E%3C/g%3E%3Ccircle cx='20' cy='20' r='5' fill='%23fff'/%3E%3C/svg%3E">
+<script src="config.js"></script>
+<style>
+.beranda-kepala { position: relative; overflow: hidden; background: #13284a; color: #fff; }
+.beranda-kepala .wadah { position: relative; padding-top: clamp(32px, 6vw, 64px); padding-bottom: 120px; }
+.beranda-kepala h1 { color: #fff; max-width: 680px; }
+.beranda-kepala p { max-width: 620px; font-size: 17.5px; opacity: .9; margin: 0; }
+.beranda-kepala .bintang-besar { position: absolute; right: max(4vw, 16px); top: 50%; width: clamp(120px, 20vw, 220px); transform: translateY(-62%); opacity: .95; }
+@media (max-width: 700px) { .beranda-kepala .bintang-besar { display: none; } }
+.pemilih { margin-top: -88px; position: relative; padding-bottom: 64px; }
+.langkah { padding: clamp(18px, 3vw, 28px); display: grid; gap: 20px; }
+.langkah h2 { font-size: 15px; font-weight: 700; color: var(--redup); margin: 0 0 10px; }
+.segmen { display: flex; flex-wrap: wrap; gap: 8px; }
+.segmen button { min-height: 44px; padding: 8px 18px; border-radius: 999px; border: 1.5px solid var(--garis); background: #fff; font-weight: 700; cursor: pointer; }
+.segmen button:hover { border-color: var(--tinta); }
+.segmen button[aria-pressed="true"] { background: var(--tinta); color: #fff; border-color: var(--tinta); }
+.segmen.kelas button { min-width: 56px; }
+.mapel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 22px 0; }
+.kartu-mapel { position: relative; overflow: hidden; text-align: left; border: 2px solid transparent; border-radius: var(--r); background: #fff; box-shadow: var(--bayang); cursor: pointer; padding: 0; display: grid; transition: transform .15s, border-color .15s; }
+.kartu-mapel:hover { transform: translateY(-2px); }
+.kartu-mapel[aria-pressed="true"] { border-color: var(--w); }
+.kartu-mapel .pita { position: relative; height: 92px; background: var(--w); }
+.kartu-mapel .pita .pola { overflow: hidden; }
+.kartu-mapel .pita .ikon { position: absolute; left: 18px; bottom: -22px; width: 64px; height: 64px; border-radius: 16px; background: #fff; display: grid; place-items: center; box-shadow: 0 4px 14px rgba(0,0,0,.12); }
+.kartu-mapel .pita .ikon svg { width: 40px; height: 40px; }
+.kartu-mapel .isi-mapel { padding: 30px 18px 16px; }
+.kartu-mapel b { display: block; font-size: 20px; }
+.kartu-mapel small { color: var(--redup); font-size: 14px; }
+.daftar { padding: 8px; }
+.daftar h2 { padding: 14px 14px 4px; }
+.baris-materi { display: flex; align-items: center; gap: 14px; padding: 14px; border-radius: 12px; text-decoration: none; color: var(--tinta); }
+.baris-materi:hover { background: var(--mapel-muda); }
+.baris-materi .bab { flex: none; width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; text-align: center; background: var(--mapel-muda); color: var(--mapel); font-weight: 800; font-size: 13px; line-height: 1.1; }
+.baris-materi .bab b { display: block; font-size: 20px; }
+.baris-materi .judul { flex: 1; }
+.baris-materi .judul b { display: block; font-size: 17px; line-height: 1.3; }
+.baris-materi .judul small { color: var(--redup); font-size: 13.5px; }
+.baris-materi .panah { flex: none; color: var(--mapel); font-size: 22px; font-weight: 800; }
+.baris-materi + .baris-materi { border-top: 1px solid var(--garis); border-radius: 0 0 12px 12px; }
+.kosong { padding: 28px 18px; text-align: center; color: var(--redup); }
+footer { border-top: 1px solid var(--garis); padding: 24px 0 40px; color: var(--redup); font-size: 14px; }
+</style>
+</head>
+<body>
+<header class="bilah">
+  <div class="wadah">
+    <a class="merek" href="./"><span id="logo"></span><span><b id="nama-app">Lentera PAI</b><small id="nama-sekolah">Pendidikan Agama Islam</small></span></a>
+    <a class="btn kecil" href="guru.html">Portal guru</a>
+  </div>
+</header>
+
+<section class="beranda-kepala">
+  <div id="pola-kepala"></div>
+  <div class="wadah">
+    <h1>Materi PAI untuk kelasmu</h1>
+    <p>Pilih jenjang dan kelas, lalu mata pelajarannya. Materi tersusun sesuai urutan bab di buku, lengkap dengan game dan latihan soal.</p>
+    <div class="bintang-besar" id="bintang-besar"></div>
+  </div>
+</section>
+
+<main class="wadah pemilih">
+  <div class="kartu langkah">
+    <div><h2>1. Jenjang</h2><div class="segmen" id="pilih-jenjang"><span class="redup">Memuat...</span></div></div>
+    <div><h2>2. Kelas</h2><div class="segmen kelas" id="pilih-kelas"></div></div>
+  </div>
+  <div class="mapel-grid" id="pilih-mapel"></div>
+  <div class="kartu daftar" id="daftar-materi"><div class="muat">Memuat materi...</div></div>
+</main>
+
+<footer><div class="wadah" id="kaki">Lentera PAI</div></footer>
+
+<script src="app.js"></script>
+<script>
+{
+  const el = (id) => document.getElementById(id);
+  el('logo').innerHTML = LP.bintang8();
+  el('pola-kepala').innerHTML = LP.pola('rgba(255,255,255,.10)', 1.2);
+  el('bintang-besar').innerHTML = LP.bintang8('#c99a2e', '#f3d98b');
+
+  const q = new URLSearchParams(location.search);
+  let simpanan = {};
+  try { simpanan = JSON.parse(localStorage.getItem('lentera_pilihan') || '{}'); } catch (e) { simpanan = {}; }
+  const st = { j: q.get('j') || simpanan.j, k: q.get('k') || simpanan.k, m: q.get('m') || simpanan.m, data: null };
+
+  function ingat() {
+    try { localStorage.setItem('lentera_pilihan', JSON.stringify({ j: st.j, k: st.k, m: st.m })); } catch (e) { /* abaikan */ }
+    const u = new URLSearchParams({ j: st.j || '', k: st.k || '', m: st.m || '' });
+    history.replaceState(null, '', '?' + u.toString());
+  }
+
+  function gambar() {
+    const p = st.data.pengaturan, semua = st.data.materi;
+    const jenjang = p.jenjang || [];
+    if (!jenjang.some((j) => j.id === st.j)) st.j = (jenjang.find((j) => semua.some((m) => m.jenjang === j.id)) || jenjang[0] || {}).id;
+    const jj = LP.cariJenjang(p, st.j);
+    if (!jj.kelas.includes(st.k)) st.k = jj.kelas.find((k) => semua.some((m) => m.jenjang === st.j && m.kelas === k)) || jj.kelas[0];
+    const diKelas = semua.filter((m) => m.jenjang === st.j && m.kelas === st.k);
+    const mapel = p.mapel || [];
+    if (!mapel.some((m) => m.id === st.m)) st.m = (mapel.find((m) => diKelas.some((x) => x.mapel === m.id)) || mapel[0] || {}).id;
+    ingat();
+
+    el('pilih-jenjang').innerHTML = jenjang.map((j) => '<button data-j="' + LP.esc(j.id) + '" aria-pressed="' + (j.id === st.j) + '">' + LP.esc(j.nama) + '</button>').join('');
+    el('pilih-kelas').innerHTML = jj.kelas.map((k) => '<button data-k="' + LP.esc(k) + '" aria-pressed="' + (k === st.k) + '">' + LP.esc(k) + '</button>').join('') || '<span class="redup">Belum ada kelas di jenjang ini.</span>';
+    el('pilih-mapel').innerHTML = mapel.map((m) => {
+      const n = diKelas.filter((x) => x.mapel === m.id).length;
+      return '<button class="kartu-mapel" style="--w:' + LP.esc(m.warna) + '" data-m="' + LP.esc(m.id) + '" aria-pressed="' + (m.id === st.m) + '"><div class="pita">' + LP.pola('rgba(255,255,255,.22)', 1.4) +
+        '<span class="ikon">' + LP.ikonMapel(m.id, m.warna) + '</span></div><div class="isi-mapel"><b>' + LP.esc(m.nama) + '</b><small>' + (n ? n + ' materi' : 'Belum ada materi') + '</small></div></button>';
+    }).join('');
+
+    const mp = LP.cariMapel(p, st.m);
+    LP.pakaiWarna(mp.warna);
+    const daftar = diKelas.filter((x) => x.mapel === st.m).sort((a, b) => a.urutan - b.urutan);
+    el('daftar-materi').innerHTML = '<h2>' + LP.esc(mp.nama) + ' · ' + LP.esc(jj.nama) + ' kelas ' + LP.esc(st.k || '') + '</h2>' +
+      (daftar.length ? daftar.map((m) => {
+        const r = m.ringkas || {};
+        const ket = [r.bagian ? r.bagian + ' bagian' : '', (r.game || []).length ? r.game.length + ' game' : '', r.pg ? r.pg + ' soal' : ''].filter(Boolean).join(' · ');
+        return '<a class="baris-materi" href="materi.html?id=' + encodeURIComponent(m.id) + '"><span class="bab">Bab<b>' + LP.esc(m.bab || m.urutan) + '</b></span><span class="judul"><b>' + LP.baris(m.judul) + '</b><small>' + LP.esc(ket || m.buku || '') + '</small></span><span class="panah" aria-hidden="true">›</span></a>';
+      }).join('') : '<div class="kosong">Belum ada materi ' + LP.esc(mp.nama) + ' untuk kelas ini. Tunggu gurumu menerbitkannya, ya.</div>');
+
+    el('pilih-jenjang').querySelectorAll('button').forEach((b) => b.onclick = () => { st.j = b.dataset.j; st.k = null; st.m = null; gambar(); });
+    el('pilih-kelas').querySelectorAll('button').forEach((b) => b.onclick = () => { st.k = b.dataset.k; st.m = null; gambar(); });
+    el('pilih-mapel').querySelectorAll('button').forEach((b) => b.onclick = () => { st.m = b.dataset.m; gambar(); el('daftar-materi').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); });
+  }
+
+  async function muat() {
+    try {
+      st.data = await LP.panggil('beranda', {}, true);
+      const p = st.data.pengaturan;
+      el('nama-app').textContent = p.namaAplikasi || 'Lentera PAI';
+      el('nama-sekolah').textContent = p.sekolah || 'Pendidikan Agama Islam';
+      document.title = p.namaAplikasi || 'Lentera PAI';
+      el('kaki').textContent = [p.namaAplikasi, p.sekolah, p.guru ? 'Guru PAI: ' + p.guru : ''].filter(Boolean).join(' · ');
+      gambar();
+    } catch (e) {
+      el('daftar-materi').innerHTML = '<div class="galat">' + LP.esc(e.message) + '</div><p style="padding:12px 14px 0"><button class="btn" onclick="location.reload()">Coba lagi</button></p>';
+      el('pilih-jenjang').innerHTML = '';
+    }
+  }
+  muat();
+}
+</script>
+</body>
+</html>

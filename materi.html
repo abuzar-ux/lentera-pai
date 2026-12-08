@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materi · Lentera PAI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='%23c99a2e' stroke='%238a6a12' stroke-width='1.2'%3E%3Crect x='9' y='9' width='22' height='22'/%3E%3Crect x='9' y='9' width='22' height='22' transform='rotate(45 20 20)'/%3E%3C/g%3E%3Ccircle cx='20' cy='20' r='5' fill='%23fff'/%3E%3C/svg%3E">
+<script src="config.js"></script>
+<style>
+.pita-guru { background: #fbf1d6; color: #6b520c; font-weight: 700; font-size: 14px; }
+.pita-guru .wadah { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; min-height: 44px; padding-top: 6px; padding-bottom: 6px; }
+.m-kepala .bintang-sudut { position: absolute; right: max(4vw, 16px); bottom: -30px; width: 150px; opacity: .9; }
+@media (max-width: 700px) { .m-kepala .bintang-sudut { display: none; } }
+.meta-buku { margin-top: 14px !important; font-size: 14.5px !important; opacity: .85 !important; }
+</style>
+</head>
+<body>
+<header class="bilah">
+  <div class="wadah">
+    <a class="merek" id="ke-beranda" href="./"><span id="logo"></span><span><b id="nama-app">Lentera PAI</b><small id="nama-sekolah">Kembali ke daftar materi</small></span></a>
+  </div>
+</header>
+<div id="pita-guru"></div>
+<section class="m-kepala" id="kepala">
+  <div id="pola"></div>
+  <div class="wadah">
+    <div class="jejak" id="jejak"></div>
+    <h1 id="judul">Memuat materi...</h1>
+    <p class="meta-buku" id="meta-buku"></p>
+    <div class="bintang-sudut" id="bintang-sudut"></div>
+  </div>
+</section>
+<nav class="tab-materi" aria-label="Bagian materi">
+  <div class="wadah" role="tablist">
+    <button role="tab" data-tab="materi" aria-selected="true">Materi</button>
+    <button role="tab" data-tab="game" aria-selected="false">Game</button>
+    <button role="tab" data-tab="latihan" aria-selected="false">Latihan soal</button>
+    <span class="ujung"><button class="btn kecil" id="tombol-cetak" disabled>Cetak</button></span>
+  </div>
+</nav>
+<main class="wadah">
+  <section class="panel" id="panel-materi" role="tabpanel"><div class="muat">Memuat materi...</div></section>
+  <section class="panel tersembunyi" id="panel-game" role="tabpanel"></section>
+  <section class="panel tersembunyi" id="panel-latihan" role="tabpanel"></section>
+</main>
+
+<script src="app.js"></script>
+<script>
+{
+  const el = (id) => document.getElementById(id);
+  el('logo').innerHTML = LP.bintang8();
+  el('pola').innerHTML = LP.pola();
+  el('bintang-sudut').innerHTML = LP.bintang8('rgba(255,255,255,.18)', 'rgba(255,255,255,.55)');
+  const q = new URLSearchParams(location.search);
+  const id = q.get('id');
+  let pin = '';
+  try { pin = q.get('guru') ? (localStorage.getItem('lentera_pin') || '') : ''; } catch (e) { pin = ''; }
+  const guru = !!pin;
+  let m = null, peng = null;
+  const dibuat = {};
+
+  function pilihTab(t) {
+    if (!['materi', 'game', 'latihan'].includes(t)) t = 'materi';
+    document.querySelectorAll('[data-tab]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === t)));
+    ['materi', 'game', 'latihan'].forEach((x) => el('panel-' + x).classList.toggle('tersembunyi', x !== t));
+    if (m && !dibuat[t]) {
+      dibuat[t] = true;
+      if (t === 'game') LP.renderGame(el('panel-game'), m.data.game);
+      if (t === 'latihan') LP.renderLatihan(el('panel-latihan'), m, { guru: guru });
+    }
+    if (location.hash.slice(1) !== t) history.replaceState(null, '', '#' + t);
+  }
+  document.querySelectorAll('[data-tab]').forEach((b) => b.addEventListener('click', () => { pilihTab(b.dataset.tab); window.scrollTo({ top: el('kepala').offsetHeight, behavior: 'smooth' }); }));
+  window.addEventListener('hashchange', () => pilihTab(location.hash.slice(1)));
+
+  async function muat() {
+    if (!id) { el('panel-materi').innerHTML = '<div class="galat">Link materi tidak lengkap. Buka materi dari daftar di halaman depan.</div>'; el('judul').textContent = 'Materi tidak ditemukan'; return; }
+    try {
+      const r = await LP.panggil('materi', guru ? { id: id, pin: pin } : { id: id }, true);
+      m = r.materi; peng = r.pengaturan;
+      m.data = m.data || {};
+      const mp = LP.cariMapel(peng, m.mapel), jj = LP.cariJenjang(peng, m.jenjang);
+      LP.pakaiWarna(mp.warna);
+      document.title = m.judul + ' · ' + (peng.namaAplikasi || 'Lentera PAI');
+      el('nama-app').textContent = peng.namaAplikasi || 'Lentera PAI';
+      el('ke-beranda').href = './?' + new URLSearchParams({ j: m.jenjang, k: m.kelas, m: m.mapel });
+      el('jejak').innerHTML = [mp.nama, (jj.nama || '') + ' kelas ' + m.kelas, m.bab ? 'Bab ' + m.bab : ''].filter(Boolean).map((t) => '<span>' + LP.esc(t) + '</span>').join('');
+      el('judul').innerHTML = LP.baris(m.judul);
+      el('meta-buku').textContent = [m.buku, m.data.meta && m.data.meta.durasi].filter(Boolean).join(' · ');
+      el('panel-materi').innerHTML = LP.renderMateri(m.data);
+      dibuat.materi = true;
+      const nGame = LP.daftarGame(m.data.game).length, lat = m.data.latihan || {};
+      const nSoal = (lat.pilihanGanda || []).length + (lat.uraian || []).length;
+      document.querySelector('[data-tab="game"]').textContent = 'Game' + (nGame ? ' (' + nGame + ')' : '');
+      document.querySelector('[data-tab="latihan"]').textContent = 'Latihan soal' + (nSoal ? ' (' + nSoal + ')' : '');
+      if (guru) {
+        el('pita-guru').innerHTML = '<div class="pita-guru"><div class="wadah"><span>Pratinjau guru · status: ' + (m.status === 'terbit' ? 'sudah terbit, murid bisa membuka' : 'draf, murid belum bisa membuka') + '</span><a href="guru.html">Kembali ke portal guru</a></div></div>';
+      }
+      const cetak = el('tombol-cetak');
+      cetak.disabled = false;
+      cetak.onclick = () => LP.dialogCetak(m, peng, guru);
+      pilihTab(location.hash.slice(1));
+    } catch (e) {
+      el('judul').textContent = 'Materi belum bisa dibuka';
+      el('panel-materi').innerHTML = '<div class="galat">' + LP.esc(e.message) + '</div><p style="margin-top:14px"><button class="btn" onclick="location.reload()">Coba lagi</button> <a class="btn" href="./">Ke daftar materi</a></p>';
+    }
+  }
+  muat();
+}
+</script>
+</body>
+</html>
