@@ -39,7 +39,8 @@
     const p = S.peng;
     el('nama-app').textContent = p.namaAplikasi || 'Lentera PAI';
     const studio = el('ke-studio');
-    if (p.studioUrl) { studio.href = p.studioUrl; studio.onclick = null; }
+    const urlStudio = p.studioUrl || (window.LENTERA || {}).studio;
+    if (urlStudio) { studio.href = urlStudio; studio.onclick = null; }
     else { studio.removeAttribute('href'); studio.onclick = () => { LP.toast('Isi dulu link Studio Claude di menu Pengaturan.'); pindah('pengaturan'); }; }
     isiPilihan(el('f-jenjang'), [['', 'Semua jenjang']].concat(p.jenjang.map((j) => [j.id, j.nama])), el('f-jenjang').value);
     isiKelasFilter();
