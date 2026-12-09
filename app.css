@@ -102,8 +102,8 @@ textarea.isi { min-height: 88px; resize: vertical; line-height: 1.5; }
 .panel { padding: 28px 0 64px; }
 .kolom-baca { max-width: 780px; }
 .tata { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 32px; align-items: start; }
-.tata aside { position: sticky; top: 140px; display: grid; gap: 16px; }
-@media (max-width: 900px) { .tata { grid-template-columns: minmax(0, 1fr); } .tata aside { position: static; order: -1; } }
+.tata aside { position: sticky; top: 140px; display: grid; gap: 16px; max-height: calc(100vh - 156px); overflow-y: auto; overscroll-behavior: contain; padding: 2px 4px 12px 2px; }
+@media (max-width: 900px) { .tata { grid-template-columns: minmax(0, 1fr); } .tata aside { position: static; order: -1; max-height: none; overflow: visible; } }
 .tujuan { padding: 20px 22px; }
 .tujuan h3 { font-size: 16px; color: var(--mapel); }
 .tujuan ol { margin: 0; padding-left: 20px; font-size: 15px; }
